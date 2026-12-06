@@ -1,0 +1,38 @@
+{
+  "name": "photoshop-antigravity-mcp",
+  "version": "1.0.0",
+  "description": "Antigravity-native Adobe Photoshop MCP server — full photo editing, Firefly AI, vector shapes, multi-effect styles, layout/alignment, posters, YouTube thumbnails, and batch exports.",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "photoshop-antigravity-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "uxp-plugin",
+    "antigravity",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "photoshop": {
+      "command": "node",
+      "args": [
+        "/path/to/photoshop-antigravity-mcp/dist/index.js"
+      ],
+      "env": {
+        "LOG_LEVEL": "1"
+      }
+    }
+  }
+}
